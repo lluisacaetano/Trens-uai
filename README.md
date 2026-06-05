@@ -27,3 +27,4 @@ O sistema utiliza um **banco de dados local MySQL** para armazenar informações
 - **Maven** (Gerenciamento de dependências)
 
 
+
